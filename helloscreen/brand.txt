@@ -1,0 +1,30 @@
+HELLOSCREEN BRAND
+
+COLORS
+
+Logo
+  Purple          #C16EFB   gradient start
+  Pink            #ED99FF   gradient end
+  Deep purple     #3A1F73   wordmark
+  White           #FFFFFF   white logo variants
+
+Website (helloscreen.com)
+  Accent          #7657C4   primary purple
+  Lilac           #CFC3F0
+  Canvas          #F7F5F0   page background
+  Card            #FFFFFF
+  Ink             #16122A   headings and text
+  Ink 2           #3B3651   secondary text
+  Muted           #6D6883
+  Night text      #CFC8E0   text on dark sections
+  Night muted     #A69FBD
+
+FONTS
+
+  Display         Mafle              400                  h1, h2
+  Text            General Sans       400, 500, 600, 700   body and UI
+  Marker          Permanent Marker   400                  handwritten accents
+  Fallback        Montserrat
+
+General Sans is on Fontshare, Permanent Marker and Montserrat are on Google Fonts.
+Mafle is self-hosted on the site (public/fonts in www-helloscreen-com).

@@ -1,0 +1,45 @@
+USERVIEW BRAND
+
+COLORS
+
+Logo
+  Blue            #3268EE   gradient start
+  Indigo          #606CF8   gradient end
+  Navy            #143694   wordmark
+  Tint            #B2C3F9   tiny logo
+  White           #FFFFFF
+
+Website (userview.com)
+  Blue            #3268EE   primary
+  Blue dark       #2452CF   hover
+  Indigo          #606CF8
+  Navy            #143694
+  Ink             #0B1B4D   headings and text
+  Deep            #0A1640   dark sections
+  Body            #4A5578   body text
+  Mute            #636E90   secondary text
+  Tint            #B2C3F9
+  Soft            #EAF0FE   tinted surfaces
+  Wash            #F5F7FE   page washes
+  Line            #E3E8F6   borders
+  Background      #FFFFFF
+
+Dark theme
+  Page            #0C1222
+  Raised          #151C30
+  Soft            #1C2540
+  Inset           #070B17
+  Line            #232C45
+  Line strong     #3A4770
+  Ink             #F1F4FA
+  Body            #B7BFD4
+  Mute            #8A93AD
+  Bright          #CCD5EE
+  Blue            #8AA9FF
+
+FONTS
+
+  Display         Outfit    500 to 700   headings
+  Body            DM Sans   400 to 600   body and UI
+
+Both are on Google Fonts.

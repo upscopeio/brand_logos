@@ -1,0 +1,29 @@
+LIVEDOCUMENT BRAND
+
+COLORS
+
+Logo
+  Lime            #DAF134
+  Black           #000000
+  White           #FFFFFF   white logo variants
+
+Brand palette
+  Purple          #5452D8   hsl(241 63% 58%)   primary
+  Lime            #DAF134   hsl(67 87% 57%)    accent and highlight
+  Coral           #FD7658   hsl(11 98% 67%)
+  Cyan            #08C4C4   hsl(180 92% 40%)
+
+Website (livedocument.com)
+  Background      #F6F4EE   hsl(40 33% 95%)
+  Card            #F0ECE6   hsl(40 25% 92%)
+  Ink             #1C1917   hsl(20 10% 10%)    text, and text on lime
+  Muted text      #78716D   hsl(20 5% 45%)
+
+Text on purple, coral and cyan is white.
+
+FONTS
+
+  Display         Sora    400 to 800   headings
+  Text            Inter   400 to 600   body and UI
+
+Both are on Google Fonts.

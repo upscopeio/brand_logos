@@ -1,0 +1,26 @@
+UPSCOPE BRAND
+
+COLORS
+
+Logo
+  Purple          #8C59F4   gradient start
+  Pink            #DF80F9   gradient end
+  White           #FFFFFF   white logo variants
+
+Website (upscope.com)
+  Primary blue    #3C83F6   hsl(217 91% 60%)   buttons, links, accents
+  Gradient blue   #668CFF   hsl(225 100% 70%)  primary gradient end (135deg from primary)
+  Gradient cyan   #33BBFF   hsl(200 100% 60%)  accent gradient end (135deg from primary)
+  Ink             #1A212D   hsl(220 26% 14%)   text
+  Muted text      #6B7280   hsl(220 9% 46%)
+  Surface         #F3F4F6   hsl(220 14% 96%)   secondary backgrounds
+  Background      #FFFFFF
+  Dark background #0F131A   hsl(220 26% 8%)    dark theme
+
+FONTS
+
+  Headline (h1)   PT Serif       400, 700
+  Subhead (h2)    Buenard        400, 700
+  Body            Pontano Sans   300, 700
+
+All three are on Google Fonts.
